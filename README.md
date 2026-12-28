@@ -4,7 +4,7 @@ Project Overview
 End-to-end sales and customer performance analysis using **SQL Server (SSMS)** for relational data modeling and **Power BI** for interactive visualization across `Orders.csv` and `Details.csv`.
 
 Dashboard Preview
-![E-Commerce Dashboard](.png)
+![E-Commerce Dashboard](Retail-shop-sales-Dashboard.png)
 
 Key Insights
 * **Revenue & Profitability:** Analyzed total sales, net profit, order volume, and Average Order Value (AOV) across product categories.
